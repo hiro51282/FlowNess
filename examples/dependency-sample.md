@@ -1,0 +1,1 @@
+mul は mul.md だけでは成立せず、add.md を参照して仕様が成立する。 Dependency Graph はこのような Artifact Set を管理する。
