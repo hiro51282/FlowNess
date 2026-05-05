@@ -1,4 +1,5 @@
 .venv/
 poc/hello-world/.env
+poc/arithmetic/.env
 __pycache__/
 *.pyc
